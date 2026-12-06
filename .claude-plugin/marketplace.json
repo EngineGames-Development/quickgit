@@ -1,0 +1,5 @@
+{
+  "name": "quickgit",
+  "owner": { "name": "EngineGames-Development" },
+  "plugins": [{ "name": "quickgit", "source": "./", "description": "Fast git slash commands: commit, push, sync, pr, undo" }]
+}
